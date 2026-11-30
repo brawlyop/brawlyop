@@ -1,16 +1,53 @@
-## Hi there 👋
+Hi, I am Tanishk Yadav!
 
-<!--
-**brawlyop/brawlyop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About Me
 
-Here are some ideas to get you started:
+B.Tech CSE Core Student at K.R. Mangalam University, Gurugram
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning: Python, HTML, CSS, Linux shell scripting, and Git/GitHub workflows
+
+Interested in: Web Development, Artificial Intelligence, and Cybersecurity
+
+Exploring programming and building beginner-friendly projects.
+
+Technical Skills
+
+Category
+
+Technologies
+
+Languages
+
+Python (Beginner), HTML, CSS
+
+Tools
+
+Git, GitHub, VS Code, Linux Terminal
+
+Concepts
+
+File Handling, OOP Basics, Version Control, Markdown
+
+Featured Projects
+
+CSE103 Lab — LAB 3
+
+Git workflows, repository management, GitHub collaboration, and Markdown documentation.
+
+Currently Working On
+
+Semester 1 programming and web development projects.
+
+Improving Python programming skills.
+
+Learning Git and GitHub collaboration.
+
+Building my developer portfolio.
+
+Connect With Me
+
+GitHub: https://github.com/brawlyop
+
+LinkedIn: www.linkedin.com/in/tanishk-yadav-aaa691431
+
+Email: 2601010136@krmu.edu.in
